@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lights, Camera, Shadows! | Colombia 5.0</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- BARRA DE PROGRESO DE SCROLL -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="navbar">
+    <div class="nav__logo">Colombia 5.0</div>
+    <button class="nav__menu" id="menuBtn" aria-label="Menú" aria-expanded="false">☰</button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="./index.html">Inicio</a></li>
+      <li><a href="redes.html">Redes Sociales</a></li>
+      <li>
+      <button class="btn-lang" id="langToggle">
+        ES | EN
+      </button>
+    </li>
+    </ul>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-conf hero-conf--pixar" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">PIXAR ANIMATION STUDIOS</span>
+      <h1 id="pixarTitulo" data-text="Lights, Camera, Shadows!">
+        Lights, Camera, Shadows!
+      </h1>
+      <h2 class="pixar-subtitle">Ian Megibben · Director of Photography & Lighting</h2>
+      <p id="txtPixarHero">
+        Descubre cómo la iluminación, la dirección de fotografía
+        y las sombras transforman personajes e historias en
+        producciones animadas de talla mundial.
+      </p>
+    </div>
+  </section>
+
+  <!-- SPEAKER -->
+  <section class="speaker-premium reveal">
+    <div class="speaker-header">
+      <div class="speaker-photo">
+        <img src="img/ian.jpg" alt="Ian Megibben">
+      </div>
+      <div class="speaker-title">
+        <span class="speaker-badge">CONFERENCISTA INTERNACIONAL</span>
+        <h2 class="pixar-subtitle" id="txtPixarSubtitulo">
+        Ian Megibben · Director of Photography & Lighting
+        </h2>
+        <h3>Pixar Animation Studios · Director of Photography & Lighting</h3>
+      </div>
+    </div>
+    <div class="speaker-content">
+      <div class="speaker-info-card">
+        <h4 id="txtTrayectoria">
+          🎬 Trayectoria
+        </h4>
+        <p id="txtTrayectoriaDesc">
+            Ha trabajado en producciones icónicas como Ratatouille, WALL-E, Up, Brave, Toy Story 3, Inside Out y Finding Dory.
+        </p>
+      </div>
+      <div class="speaker-info-card">
+        <h4 id="txtExperiencia">
+          🏆 Experiencia
+        </h4>
+        <p id="txtExperienciaDesc">
+          Especialista en iluminación cinematográfica y dirección de fotografía para películas animadas ganadoras del Oscar.
+        </p>
+      </div>
+      <div class="speaker-info-card">
+        <h4 id="txtConferencia">
+          🦫 Conferencia</h4>
+        <p id="txtConferenciaDesc">
+          Lights, Camera, Shadows! Una mirada al arte de construir emociones mediante iluminación y narrativa visual.
+        </p>
+        <div class="speaker-date">📅 09 Mayo 2026 &nbsp; ⏰ 10:00 AM</div>
+      </div>  
+    </div>
+  </section>
+
+  <!-- RESUMEN -->
+  <section id="resumen">
+    <h2 class="section-title"id="txtResumen">Resumen de la Conferencia</h2>
+    <div class="evento resumen-pixar">
+      <div class="resumen-texto reveal">
+        <p id="txtResumen1"></p>
+          Durante la conferencia, Ian Megibben compartió cómo la iluminación, la composición visual y las sombras permiten transmitir emociones y fortalecer la narrativa dentro de las producciones animadas.
+        </p>
+        <br>
+        <p id="txtResumen2">
+          También explicó parte del proceso creativo utilizado en Pixar para desarrollar mundos visualmente impactantes y personajes memorables, destacando ejemplos de proyectos recientes como Hoppers.
+        </p>
+      </div>
+      <div class="resumen-galeria reveal" style="transition-delay:.15s">
+        <img src="img/hop1.jpg" alt="Pixar Hoppers 1" data-caption="Hoppers · Concept Art">
+        <img src="img/hop2.jpg" alt="Pixar Hoppers 2" data-caption="Hoppers · Iluminación">
+        <img src="img/hop3.jpg" alt="Pixar Hoppers 3" data-caption="Hoppers · Personajes">
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMAS -->
+  <section id="temas">
+    <h2 class="section-title" id="txtTemas">Temas Principales</h2>
+    <div class="glossary-grid">
+      <div class="glossary-card reveal">
+        <h3>☁️ Contraste e Iluminación</h3>
+        <p>Aprovechamiento del espacio y la luz para crear profundidad visual y estados emocionales en cada escena.</p>
+      </div>
+      <div class="glossary-card reveal" style="transition-delay:.1s">
+        <h3>📊 Cámara y Acción</h3>
+        <p>Cómo plasmar emociones a través de las cámaras. Cada encuadre cuenta una historia de inspiración y crecimiento.</p>
+      </div>
+      <div class="glossary-card reveal" style="transition-delay:.2s">
+        <h3>🤖 Inteligencia Artificial</h3>
+        <p>Automatización inteligente y optimización de procesos. Mejora en trabajos manuales y aprovechamiento de herramientas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios">
+    <h2 class="section-title" id="txtBeneficios">Beneficios de la Transformación Digital</h2>
+    <div class="conference-grid">
+      <div class="conference-card reveal">
+        <div class="card-content">
+          <h3>⚡ Mayor Productividad</h3>
+          <p>Pixar ha podido llevar la animación a un nivel mucho más avanzado gracias al uso de herramientas digitales de modelado 3D, simulación y renderizado, creando películas con realismo visual impresionante.</p>
+        </div>
+      </div>
+      <div class="conference-card reveal" style="transition-delay:.1s">
+        <div class="card-content">
+          <h3>📈 Mejores Decisiones</h3>
+          <p>Los equipos de arte, programación y narrativa pueden trabajar de forma conectada en sistemas digitales compartidos, incluso en diferentes lugares, haciendo la producción más organizada y eficiente.</p>
+        </div>
+      </div>
+      <div class="conference-card reveal" style="transition-delay:.2s">
+        <div class="card-content">
+          <h3>🌍 Competitividad</h3>
+          <p>Pixar ha logrado mantener una calidad consistente en sus producciones, lo que fortalece su marca y le permite seguir siendo un referente mundial en la industria de la animación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria">
+    <h2 class="section-title" id="txtMomentos">Momentos del Evento</h2>
+    <div class="pixar-gallery evento">
+      <img src="img/hoper3.jpg"  alt="Evento Pixar 1" data-caption="Evento Colombia 5.0 · Pixar">
+      <img src="img/hooper1.jpg" alt="Evento Pixar 2" data-caption="Ian Megibben en Colombia 5.0">
+      <img src="img/hooper2.jpg" alt="Evento Pixar 3" data-caption="Conferencia Lights, Camera, Shadows!">
+    </div>
+  </section>
+
+  <!-- DESTACADO -->
+  <section>
+        <h2 class="section-title" id="txtDestacado">
+          Lo más destacado
+        </h2>
+    <div class="glossary-grid">
+      <div class="glossary-card reveal">
+        <h3>🎬 Dirección de Fotografía</h3>
+        <p>Define la apariencia visual y la narrativa de cada escena.</p>
+      </div>
+      <div class="glossary-card reveal" style="transition-delay:.1s">
+        <h3>💡 Iluminación</h3>
+        <p>Crea emociones, profundidad y realismo en los personajes.</p>
+      </div>
+      <div class="glossary-card reveal" style="transition-delay:.2s">
+        <h3>🦫 Hoppers</h3>
+        <p>Próxima producción animada donde Ian lideró aspectos visuales clave.</p>
+      </div>
+      <div class="glossary-card reveal" style="transition-delay:.3s">
+        <h3>🏆 Pixar Studios</h3>
+        <p>Referente mundial en innovación y animación digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSIÓN -->
+  <section id="etica">
+    <h2 id="txtConclusion">
+      Conclusión
+    </h2>
+    <p>
+      Ian nos muestra que en cada uno de sus trabajos va mejorando sus técnicas y el aprovechamiento
+      de las luces y el contraste para que cada espectador se adapte a la película y mejore su
+      experiencia, logrando destacar entre las producciones más reconocidas del cine.
+    </p>
+    <p style="margin-top:1rem">
+      También nos enseña que el trabajo en equipo detrás de cámaras es la parte más importante
+      de la creación de estos contenidos, ya que así ha logrado cautivar sentimientos y enseñanzas
+      para el diario vivir.
+    </p>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
+    <button class="lightbox__close" id="lbClose" aria-label="Cerrar">✕</button>
+    <button class="lightbox__prev"  id="lbPrev"  aria-label="Anterior">‹</button>
+    <button class="lightbox__next"  id="lbNext"  aria-label="Siguiente">›</button>
+    <div class="lightbox__inner">
+      <img class="lightbox__img" id="lbImg" src="" alt="">
+      <p class="lightbox__caption" id="lbCaption"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Colombia 5.0 © 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  
+</body>
+</html>
